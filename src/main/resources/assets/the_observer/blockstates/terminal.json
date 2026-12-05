@@ -1,0 +1,64 @@
+{
+  "variants": {
+    "facing=north,powered=false,ringing=false": {
+      "model": "the_observer:block/terminal_sleep"
+    },
+    "facing=north,powered=false,ringing=true": {
+      "model": "the_observer:block/terminal_ring"
+    },
+    "facing=north,powered=true,ringing=false": {
+      "model": "the_observer:block/terminal"
+    },
+    "facing=north,powered=true,ringing=true": {
+      "model": "the_observer:block/terminal_ring"
+    },
+    "facing=east,powered=false,ringing=false": {
+      "model": "the_observer:block/terminal_sleep",
+      "y": 90
+    },
+    "facing=east,powered=false,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 90
+    },
+    "facing=east,powered=true,ringing=false": {
+      "model": "the_observer:block/terminal",
+      "y": 90
+    },
+    "facing=east,powered=true,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 90
+    },
+    "facing=south,powered=false,ringing=false": {
+      "model": "the_observer:block/terminal_sleep",
+      "y": 180
+    },
+    "facing=south,powered=false,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 180
+    },
+    "facing=south,powered=true,ringing=false": {
+      "model": "the_observer:block/terminal",
+      "y": 180
+    },
+    "facing=south,powered=true,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 180
+    },
+    "facing=west,powered=false,ringing=false": {
+      "model": "the_observer:block/terminal_sleep",
+      "y": 270
+    },
+    "facing=west,powered=false,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 270
+    },
+    "facing=west,powered=true,ringing=false": {
+      "model": "the_observer:block/terminal",
+      "y": 270
+    },
+    "facing=west,powered=true,ringing=true": {
+      "model": "the_observer:block/terminal_ring",
+      "y": 270
+    }
+  }
+}

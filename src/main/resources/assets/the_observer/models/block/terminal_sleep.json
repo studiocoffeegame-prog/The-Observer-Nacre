@@ -1,0 +1,6 @@
+{
+  "parent": "the_observer:block/terminal",
+  "textures": {
+    "screen": "the_observer:block/station_sleep"
+  }
+}

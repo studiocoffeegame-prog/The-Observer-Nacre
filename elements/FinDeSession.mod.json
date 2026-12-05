@@ -1,0 +1,9 @@
+{
+  "_fv": 80,
+  "_type": "function",
+  "definition": {
+    "name": "fin_de_session",
+    "namespace": "mod",
+    "code": "execute if entity @s[type=minecraft:player] run observer stop"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "the_observer:item/observer_spawn_egg"
+  }
+}

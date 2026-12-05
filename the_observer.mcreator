@@ -1,0 +1,575 @@
+{
+  "mod_elements": [
+    {
+      "name": "ComputerBlock",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "computer_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/block/ComputerBlock.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "StationDesk",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "station_desk",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/station/StationDesk.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "StationScreen",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "station_screen",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/StationScreen.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "SettingsScreen",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "settings_screen",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/SettingsScreen.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "SilverMirrorBlock",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "silver_mirror_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/mirror/SilverMirrorBlock.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "SilverMirrorEntity",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "silver_mirror_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/mirror/SilverMirrorEntity.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "SilverMirrorRenderer",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "silver_mirror_renderer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/renderer/SilverMirrorRenderer.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "MirrorFeed",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mirror_feed",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/MirrorFeed.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "MirrorStream",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mirror_stream",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/station/MirrorStream.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "MirrorCamera",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mirror_camera",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/station/MirrorCamera.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "CinematicManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "cinematic_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/CinematicManager.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "OpticsScreen",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "optics_screen",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/OpticsScreen.java"
+        ]
+      },
+      "path": "~/Miroir"
+    },
+    {
+      "name": "ObserverEntity",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "observer_entity",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/entity/ObserverEntity.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "ReceiverModel",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "receiver_model",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/renderer/ReceiverModel.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "ObserverRenderer",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "observer_renderer",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/renderer/ObserverRenderer.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "JointClips",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "joint_clips",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/renderer/JointClips.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "MaskTexture",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "mask_texture",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/MaskTexture.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "ObserverApparition",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "observer_apparition",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/ObserverApparition.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "ScenarioManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "scenario_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/ScenarioManager.java"
+        ]
+      },
+      "path": "~/Scenario"
+    },
+    {
+      "name": "Interview",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "interview",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/Interview.java"
+        ]
+      },
+      "path": "~/Scenario"
+    },
+    {
+      "name": "ObserverCommands",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "observer_commands",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/ObserverCommands.java"
+        ]
+      },
+      "path": "~/Scenario"
+    },
+    {
+      "name": "PlayerHistoryManager",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "player_history_manager",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/PlayerHistoryManager.java"
+        ]
+      },
+      "path": "~/Scenario"
+    },
+    {
+      "name": "EssaiApparition",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "essai_apparition",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_observer/function/essai_apparition.mcfunction"
+        ]
+      },
+      "path": "~/Essais en jeu"
+    },
+    {
+      "name": "EssaiEntretien",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "essai_entretien",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_observer/function/essai_entretien.mcfunction"
+        ]
+      },
+      "path": "~/Essais en jeu"
+    },
+    {
+      "name": "FinDeSession",
+      "type": "function",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fin_de_session",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/the_observer/function/fin_de_session.mcfunction"
+        ]
+      },
+      "path": "~/Essais en jeu"
+    },
+    {
+      "name": "VeilleEvent",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "veille_event",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/horror/VeilleEvent.java"
+        ]
+      },
+      "path": "~/Scenario"
+    },
+    {
+      "name": "StationTypeface",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "station_typeface",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/station/StationTypeface.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "WatchArchive",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "watch_archive",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/WatchArchive.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "DesktopRelay",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "desktop_relay",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/DesktopRelay.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "RelayBudget",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "relay_budget",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/RelayBudget.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "RelayMedia",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "relay_media",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/RelayMedia.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "SignalCodec",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "signal_codec",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/SignalCodec.java"
+        ]
+      },
+      "path": "~/Observateur"
+    },
+    {
+      "name": "RelaySettingsScreen",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "relay_settings_screen",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/RelaySettingsScreen.java"
+        ]
+      },
+      "path": "~/Poste Nacre"
+    },
+    {
+      "name": "SignalAtmosphere",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "signal_atmosphere",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/theobserver/client/SignalAtmosphere.java"
+        ]
+      },
+      "path": "~/Observateur"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "subtitles.the_observer.breath": "Breath",
+      "subtitles.the_observer.chase": "Chase",
+      "subtitles.the_observer.cinematic": "Cinematic",
+      "subtitles.the_observer.distant_knock": "Distant knock",
+      "subtitles.the_observer.distortion": "Distortion",
+      "subtitles.the_observer.finale": "Finale",
+      "subtitles.the_observer.footstep_far": "Footstep far",
+      "subtitles.the_observer.footstep_near": "Footstep near",
+      "subtitles.the_observer.glass_crack": "Glass crack",
+      "subtitles.the_observer.glass_tap": "Glass tap",
+      "subtitles.the_observer.hangup": "Hangup",
+      "subtitles.the_observer.heartbeat": "Heartbeat",
+      "subtitles.the_observer.jumpscare": "Jumpscare",
+      "subtitles.the_observer.jumpscare_echo": "Jumpscare echo",
+      "subtitles.the_observer.metal_creak": "Metal creak",
+      "subtitles.the_observer.near_knock": "Near knock",
+      "subtitles.the_observer.notification": "Notification",
+      "subtitles.the_observer.pickup": "Pickup",
+      "subtitles.the_observer.reveal": "Reveal",
+      "subtitles.the_observer.static_high": "Static high",
+      "subtitles.the_observer.static_low": "Static low",
+      "subtitles.the_observer.tension": "Tension",
+      "subtitles.the_observer.transition": "Transition",
+      "subtitles.the_observer.vanish": "Vanish",
+      "subtitles.the_observer.whisper": "Whisper",
+      "subtitles.the_observer.wood_creak": "Wood creak",
+      "subtitles.the_observer.terminalsound": "Terminal rings",
+      "key.the_observer.settings": "Settings",
+      "key.the_observer.stop": "Emergency stop",
+      "block.the_observer.terminal": "Terminal",
+      "item.the_observer.observer_spawn_egg": "Observer Spawn Egg",
+      "entity.the_observer.observer": "The Observer",
+      "block.the_observer.silver_mirror": "Watchstation Mirror",
+      "subtitles.the_observer.relay_voice": "A synthetic voice crosses the relay",
+      "subtitles.the_observer.key": "Relay key clicks"
+    },
+    "fr_fr": {
+      "subtitles.the_observer.breath": "Une respiration",
+      "subtitles.the_observer.chase": "Une course",
+      "subtitles.the_observer.cinematic": "Une nappe grave monte",
+      "subtitles.the_observer.distant_knock": "Un coup lointain",
+      "subtitles.the_observer.distortion": "Le signal se déforme",
+      "subtitles.the_observer.finale": "Le dernier signal s’éteint",
+      "subtitles.the_observer.footstep_far": "Des pas au loin",
+      "subtitles.the_observer.footstep_near": "Des pas tout proches",
+      "subtitles.the_observer.glass_crack": "Du verre craque",
+      "subtitles.the_observer.glass_tap": "Un tintement",
+      "subtitles.the_observer.hangup": "Connexion fermée",
+      "subtitles.the_observer.heartbeat": "Un cœur bat",
+      "subtitles.the_observer.jumpscare": "Un choc soudain",
+      "subtitles.the_observer.jumpscare_echo": "Un choc résonne",
+      "subtitles.the_observer.metal_creak": "Du métal grince",
+      "subtitles.the_observer.near_knock": "Quelqu’un frappe",
+      "subtitles.the_observer.notification": "Un message arrive",
+      "subtitles.the_observer.pickup": "Connexion ouverte",
+      "subtitles.the_observer.reveal": "Une présence apparaît",
+      "subtitles.the_observer.static_high": "Le signal grésille",
+      "subtitles.the_observer.static_low": "Des parasites",
+      "subtitles.the_observer.tension": "Un bourdonnement grave",
+      "subtitles.the_observer.transition": "Le signal change",
+      "subtitles.the_observer.vanish": "Une présence disparaît",
+      "subtitles.the_observer.whisper": "Un murmure indistinct",
+      "subtitles.the_observer.wood_creak": "Du bois craque",
+      "subtitles.the_observer.terminalsound": "Le terminal sonne",
+      "key.the_observer.settings": "Paramètres",
+      "key.the_observer.stop": "Arrêt immédiat",
+      "block.the_observer.terminal": "Terminal",
+      "item.the_observer.observer_spawn_egg": "Œuf d’apparition de l’Observateur",
+      "entity.the_observer.observer": "L’Observateur",
+      "block.the_observer.silver_mirror": "Miroir de veille",
+      "subtitles.the_observer.relay_voice": "Une voix de synthèse traverse le relais",
+      "subtitles.the_observer.key": "Une touche du relais claque"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/theobserver/TheObserverMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Poste Nacre",
+        "children": []
+      },
+      {
+        "name": "Miroir",
+        "children": []
+      },
+      {
+        "name": "Observateur",
+        "children": []
+      },
+      {
+        "name": "Scenario",
+        "children": []
+      },
+      {
+        "name": "Essais en jeu",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "the_observer",
+    "modName": "The Observer — Nacre",
+    "version": "1.2.0",
+    "description": "Une station de veille, un miroir et une silhouette qui apprend tes gestes.",
+    "author": "The Observer",
+    "websiteURL": "",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "modElementsPackage": "net.mcreator.theobserver"
+  },
+  "mcreatorVersion": 202600233518
+}

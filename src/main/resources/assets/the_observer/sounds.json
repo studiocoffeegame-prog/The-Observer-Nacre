@@ -1,0 +1,284 @@
+{
+  "horror_breath": {
+    "subtitle": "subtitles.the_observer.breath",
+    "sounds": [
+      {
+        "name": "the_observer:horror_breath",
+        "stream": false
+      }
+    ]
+  },
+  "horror_chase": {
+    "subtitle": "subtitles.the_observer.chase",
+    "sounds": [
+      {
+        "name": "the_observer:horror_chase",
+        "stream": false
+      }
+    ]
+  },
+  "horror_cinematic": {
+    "subtitle": "subtitles.the_observer.cinematic",
+    "sounds": [
+      {
+        "name": "the_observer:horror_cinematic",
+        "stream": true
+      }
+    ]
+  },
+  "horror_distant_knock": {
+    "subtitle": "subtitles.the_observer.distant_knock",
+    "sounds": [
+      {
+        "name": "the_observer:horror_distant_knock",
+        "stream": false
+      }
+    ]
+  },
+  "horror_distortion": {
+    "subtitle": "subtitles.the_observer.distortion",
+    "sounds": [
+      {
+        "name": "the_observer:horror_distortion",
+        "stream": false
+      }
+    ]
+  },
+  "horror_finale": {
+    "subtitle": "subtitles.the_observer.finale",
+    "sounds": [
+      {
+        "name": "the_observer:horror_finale",
+        "stream": false
+      }
+    ]
+  },
+  "horror_footstep_far": {
+    "subtitle": "subtitles.the_observer.footstep_far",
+    "sounds": [
+      {
+        "name": "the_observer:horror_footstep_far",
+        "stream": false
+      },
+      {
+        "name": "the_observer:shingle",
+        "weight": 2
+      }
+    ]
+  },
+  "horror_footstep_near": {
+    "subtitle": "subtitles.the_observer.footstep_near",
+    "sounds": [
+      {
+        "name": "the_observer:horror_footstep_near",
+        "stream": false
+      }
+    ]
+  },
+  "horror_glass_crack": {
+    "subtitle": "subtitles.the_observer.glass_crack",
+    "sounds": [
+      {
+        "name": "the_observer:horror_glass_crack",
+        "stream": false
+      }
+    ]
+  },
+  "horror_glass_tap": {
+    "subtitle": "subtitles.the_observer.glass_tap",
+    "sounds": [
+      {
+        "name": "the_observer:horror_glass_tap",
+        "stream": false
+      },
+      {
+        "name": "the_observer:glass_silt",
+        "weight": 2
+      }
+    ]
+  },
+  "horror_hangup": {
+    "subtitle": "subtitles.the_observer.hangup",
+    "sounds": [
+      {
+        "name": "the_observer:horror_hangup",
+        "stream": false
+      }
+    ]
+  },
+  "horror_heartbeat": {
+    "subtitle": "subtitles.the_observer.heartbeat",
+    "sounds": [
+      {
+        "name": "the_observer:horror_heartbeat",
+        "stream": false
+      }
+    ]
+  },
+  "horror_jumpscare": {
+    "subtitle": "subtitles.the_observer.jumpscare",
+    "sounds": [
+      {
+        "name": "the_observer:horror_jumpscare",
+        "stream": false
+      }
+    ]
+  },
+  "horror_jumpscare_echo": {
+    "subtitle": "subtitles.the_observer.jumpscare_echo",
+    "sounds": [
+      {
+        "name": "the_observer:horror_jumpscare_echo",
+        "stream": false
+      }
+    ]
+  },
+  "horror_metal_creak": {
+    "subtitle": "subtitles.the_observer.metal_creak",
+    "sounds": [
+      {
+        "name": "the_observer:horror_metal_creak",
+        "stream": false
+      }
+    ]
+  },
+  "horror_near_knock": {
+    "subtitle": "subtitles.the_observer.near_knock",
+    "sounds": [
+      {
+        "name": "the_observer:horror_near_knock",
+        "stream": false
+      }
+    ]
+  },
+  "horror_notification": {
+    "subtitle": "subtitles.the_observer.notification",
+    "sounds": [
+      {
+        "name": "the_observer:horror_notification",
+        "stream": false
+      },
+      {
+        "name": "the_observer:relay_key",
+        "weight": 2
+      }
+    ]
+  },
+  "horror_pickup": {
+    "subtitle": "subtitles.the_observer.pickup",
+    "sounds": [
+      {
+        "name": "the_observer:horror_pickup",
+        "stream": false
+      }
+    ]
+  },
+  "horror_reveal": {
+    "subtitle": "subtitles.the_observer.reveal",
+    "sounds": [
+      {
+        "name": "the_observer:horror_reveal",
+        "stream": false
+      }
+    ]
+  },
+  "horror_static_high": {
+    "subtitle": "subtitles.the_observer.static_high",
+    "sounds": [
+      {
+        "name": "the_observer:horror_static_high",
+        "stream": false
+      }
+    ]
+  },
+  "horror_static_low": {
+    "subtitle": "subtitles.the_observer.static_low",
+    "sounds": [
+      {
+        "name": "the_observer:horror_static_low",
+        "stream": false
+      },
+      {
+        "name": "the_observer:carrier",
+        "weight": 2
+      }
+    ]
+  },
+  "horror_tension": {
+    "subtitle": "subtitles.the_observer.tension",
+    "sounds": [
+      {
+        "name": "the_observer:horror_tension",
+        "stream": false
+      }
+    ]
+  },
+  "horror_transition": {
+    "subtitle": "subtitles.the_observer.transition",
+    "sounds": [
+      {
+        "name": "the_observer:horror_transition",
+        "stream": false
+      }
+    ]
+  },
+  "horror_vanish": {
+    "subtitle": "subtitles.the_observer.vanish",
+    "sounds": [
+      {
+        "name": "the_observer:horror_vanish",
+        "stream": false
+      }
+    ]
+  },
+  "horror_whisper": {
+    "subtitle": "subtitles.the_observer.whisper",
+    "sounds": [
+      {
+        "name": "the_observer:horror_whisper",
+        "stream": false
+      },
+      {
+        "name": "the_observer:undertow",
+        "weight": 2
+      }
+    ]
+  },
+  "horror_wood_creak": {
+    "subtitle": "subtitles.the_observer.wood_creak",
+    "sounds": [
+      {
+        "name": "the_observer:horror_wood_creak",
+        "stream": false
+      },
+      {
+        "name": "the_observer:rigging",
+        "weight": 2
+      }
+    ]
+  },
+  "terminalsound": {
+    "subtitle": "subtitles.the_observer.terminalsound",
+    "sounds": [
+      {
+        "name": "the_observer:terminalsound",
+        "stream": false
+      }
+    ]
+  },
+  "relay_voice": {
+    "subtitle": "subtitles.the_observer.relay_voice",
+    "sounds": [
+      {
+        "name": "the_observer:undertow",
+        "stream": true
+      }
+    ]
+  },
+  "horror_key": {
+    "subtitle": "subtitles.the_observer.key",
+    "sounds": [
+      "the_observer:relay_key"
+    ]
+  }
+}

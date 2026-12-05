@@ -1,0 +1,9 @@
+{
+  "_fv": 80,
+  "_type": "function",
+  "definition": {
+    "name": "essai_apparition",
+    "namespace": "mod",
+    "code": "execute if entity @s[type=minecraft:player] run observer spawn"
+  }
+}

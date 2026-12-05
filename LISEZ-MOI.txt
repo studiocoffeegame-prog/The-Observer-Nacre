@@ -1,0 +1,115 @@
+THE OBSERVER — NACRE 1.2.0
+Projet source MCreator 2026.2.33518 • Minecraft 26.1.2 • NeoForge 26.1.2.95 • Java 25
+
+OUVRIR ET CONSTRUIRE
+Extraire le ZIP et ouvrir the_observer.mcreator dans MCreator. Pour construire sous
+Windows, exécuter gradlew.bat build depuis le dossier qui contient build.gradle.
+Sur Linux ou macOS, utiliser ./gradlew build. Le JAR produit se trouve dans
+build/libs. Le wrapper demande Gradle 9.6.1 et le projet utilise un JDK 25.
+Cette livraison contient les sources. Le build complet n’a pas pu aboutir dans
+l’environnement de préparation. Voir VÉRIFICATIONS ci-dessous.
+
+COMMENCER EN SURVIE
+Récupérer une vitre pour découvrir la recette du miroir. Le verre teinté débloque
+celle du terminal. Fer, cuivre et redstone entrent dans sa fabrication. Poser le
+terminal, accepter la veille, puis continuer à explorer. Les relevés peuvent
+commencer après environ une à deux minutes. Le double historique apparaît plus
+tard dans le scénario. L’accroupissement et le regard peuvent dissiper une
+silhouette lointaine. Le terminal rouvre la question ou le geste en attente.
+L’œuf du Veilleur se fabrique avec un éclat d’écho, deux éclats d’améthyste,
+un œuf et un bloc de redstone. Il reste facultatif pour finir le récit.
+
+L ouvre la régie. Échap passe un plan. F8 coupe la session et les périphériques.
+Les commandes /observer et les trois fonctions de diagnostic restent disponibles.
+La phase, le délai restant, la mue et l’entretien sont sauvegardés par joueur.
+Réactiver le terminal reprend la veille. Une lecture de mouvements interrompue
+enregistre un nouvel extrait dans le monde courant pour éviter une projection
+dans une ancienne dimension. /observer reset efface le point de reprise.
+
+LE VEILLEUR ET LE POSTE
+Trois silhouettes apparentées portent un œil fendu, une carène, une ailette et
+des doigts articulés. Neuf pistes couvrent la veille, la marche, la course et
+les étapes du récit. Les manifestations distantes peuvent chercher un couvert.
+La proximité agit sur les bords de l’écran, le champ de vision et la teinte du
+brouillard. Les pas sur le gravier, le gréement, le souffle, la touche du relais,
+le verre et les parasites disposent de six nouveaux enregistrements synthétisés.
+
+La caméra interpole sa position et contrôle les obstacles. Les plans masquent
+le joueur local, son équipement, les mains et le HUD. Le contrechamp photographique
+cadre volontairement le personnage. Sa photo de jeu apparaît dans contrechamp.img
+et reste en mémoire jusqu’à la coupure. La vitre du miroir conserve son reflet.
+Les archives du poste utilisent les glyphes bitmap fournis par Minecraft. Le
+registre se déverrouille au terminal avec « sceau SEL », « sceau VERRE » ou
+« sceau CUIVRE », selon l’indice. Le voyant du bloc indique sommeil, invitation
+ou activité. L’aperçu PNG joint provient du bureau Java de cette version.
+
+WEBCAM ET PÉRIPHÉRIQUES
+Cliquer sur la webcam puis confirmer l’aperçu local. Le pilote WinRT demande un
+flux BGRA de 256 × 192, avec conversion locale si le pilote impose une autre
+taille. Le témoin affiche le temps restant. La session dure au plus 30 secondes.
+La fermeture, la perte de focus et F8 coupent le flux. Les images passent par
+un tube local. OpenCV reste une alternative facultative pour le miroir. La
+reconnaissance des mains par caméra conserve son module Python et MediaPipe
+facultatif. Le bouton clavier suffit pour progresser. La dictée et la voix
+système héritées restent disponibles dans le poste.
+
+RELAIS OPENAI
+Dans la régie, activer séparément la direction, les masques et la voix. Coller
+une clé de session ou utiliser OPENAI_API_KEY sur le client. La clé collée reste
+en mémoire. Le directeur reçoit des catégories de lieu, de geste, de dernier
+événement et de chapitre. Les réponses libres à l’entretien sont réduites à un
+motif de jeu sur le client avant tout appel OpenAI. Comme dans le projet initial,
+une réponse validée à l’entretien est transmise au serveur Minecraft de la partie.
+
+Le directeur utilise /v1/chat/completions (gpt-4.1-mini) avec schéma JSON strict.
+Le serveur valide le joueur, la phase, la décision et le ticket temporaire.
+Le relais propose silence, pas, craquement, observation, contrechamp ou
+chuchotement. Il écrit aussi un relevé et une énigme et choisit parmi trois
+cadrages et trois motifs. Les comportements hors ligne prennent le relais.
+Les images proviennent de /v1/images/generations (gpt-image-2, qualité basse,
+1024 × 1024). Le client les réduit, les projette sur les UV du visage et du torse
+et fond les pixels du nouvel atlas en seize étapes. /v1/audio/speech utilise
+gpt-4o-mini-tts et le timbre Onyx, avec direction vocale, filtrage et écho local.
+Le son passe par la catégorie Créatures hostiles de Minecraft. L’animation de
+la paupière accompagne la voix lorsqu’une manifestation est présente.
+
+La provision par défaut est de 10 cents US par jour UTC, réglable à 5, 10, 25
+ou 50 cents. Chaque tentative réserve avant envoi 1 cent pour le texte, 4 pour
+l’image ou 2 pour la voix, dans la limite de 24 appels. Un délai dépassé conserve
+sa réservation. Ce compteur local est une estimation. La facturation du compte
+et les appels d’autres applications dépendent du fournisseur. Un cache local
+de 32 entrées limite les nouvelles générations. Le récit et les textures livrées
+restent accessibles quand le réseau ou le crédit manque.
+
+WINDOWS
+Les cinq autorisations sont indépendantes et désactivées au départ. Elles
+couvrent la notification Windows, la fenêtre de terminal, le document, le PNG
+de fond d’écran et le carillon. L’IA sélectionne une action prédéfinie. Les
+textes reçus sont affichés comme texte. Le PNG est appliqué manuellement par
+le joueur s’il le souhaite. Les preuves sont déposées dans the_observer/preuves,
+dans le répertoire du jeu. La coupure retire les exports suivis de la session.
+Les archives fictives par partie et les médias générés restent dans
+the_observer/archives et the_observer/cache. Le mod n’envoie ni photo, ni image
+de webcam, ni fichier importé à OpenAI.
+
+VÉRIFICATIONS DE CETTE LIVRAISON
+• Analyse syntaxique des 53 sources Java, test compris.
+• Compilation autonome de StationDesk, StationTypeface, MirrorCamera, MirrorStream,
+  SignalCodec, RelayBudget et NacreChecks avec le compilateur disponible (Java 21).
+• Exécution réussie des tests du protocole miroir, de la conversion BGRA et de
+  l’inversion gauche-droite, du placement UV sur les trois atlas, de l’écho PCM,
+  des entrées invalides, des réservations concurrentes et de la remise à zéro UTC.
+• Rendu du bureau à trois largeurs, navigation dans les fenêtres, accès à la
+  photographie et saisie d’une solution au clavier. Apercu_Nacre.png montre le
+  rendu du poste hors jeu avec les glyphes de Minecraft 26.1.2.
+• Décodage des 33 fichiers Ogg et des 17 PNG de textures. Contrôle des références
+  des modèles, traductions, sons, trois recettes, avancées, tables de butin,
+  neuf clips et 34 éléments MCreator. Métadonnées de packs vérifiées contre les
+  formats du client (84.0) et des données (101.1) de la version fournie.
+• gradlew build tenté. Le téléchargement de Gradle 9.6.1 échoue avec « Network
+  is unreachable ». Aucun JAR installable n’est livré. Les tests autonomes sont
+  également reliés à la tâche Gradle check sous le nom verifyNacre.
+• À valider sur un poste équipé : compilation Java 25 / NeoForge, lancement solo
+  et serveur dédié avec deux clients, reprise réelle d’un monde, rendu GPU et
+  collisions en jeu, pilote WinRT physique, notifications Windows et appels aux
+  trois services OpenAI avec un compte autorisé. Aucun appel payant n’a été fait.

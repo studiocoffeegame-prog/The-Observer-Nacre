@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "MEM",
+    " R "
+  ],
+  "key": {
+    "A": "minecraft:echo_shard",
+    "M": "minecraft:amethyst_shard",
+    "E": "minecraft:egg",
+    "R": "minecraft:redstone_block"
+  },
+  "result": {
+    "id": "the_observer:observer_spawn_egg",
+    "count": 1
+  }
+}

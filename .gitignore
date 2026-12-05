@@ -1,0 +1,16 @@
+.gradle/
+build/
+run/
+runs/
+.eclipse/
+.idea/
+.mcreator/localHistory/
+.mcreator/workspaceBackups/
+.mcreator/generatorGradleCache
+.mcreator/userSettings
+*.class
+*.log
+*.bak
+.env
+.env.*
+.git-backup/
